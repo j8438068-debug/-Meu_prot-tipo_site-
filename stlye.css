@@ -14,3 +14,46 @@ header h1{
     text-align:center;
 }
 
+img { 
+    width: 150px;
+    border: 3px solid green
+}
+
+th {
+    background-color: green;
+    color:white 
+}
+
+td{
+    background-color: white;
+}
+
+#Animais{display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+#Animais div {text-align: center;}
+
+.card-areas{
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card{ background-color: aquamarine;
+border: 2px solid  aqua;
+border-radius: 30px;
+padding: 15px 25px ;
+margin: 20px ;
+max-width: 260px;
+flex: 1 1 240px;
+line-height: 1.5;
+box-shadow: 0 4px 10px rgba(0,0, 0,08);
+text-align: center;
+
+
+
+}
