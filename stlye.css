@@ -14,6 +14,15 @@ header h1{
     text-align:center;
 }
 
+.banner{
+    background-image: url(imagem/Gemini_Generated_Image_ktb3cdktb3cdktb3.jpeg);
+    min-height: 300px;
+
+    background-position: 50% 50%;
+    background-size: cover;
+    align-items: center;
+}
+
 img { 
     width: 150px;
     border: 3px solid green
@@ -55,5 +64,9 @@ box-shadow: 0 4px 10px rgba(0,0, 0,08);
 text-align: center;
 
 
+
+}
+.aba{background-color: greenyellow;
+text-align: center;
 
 }
