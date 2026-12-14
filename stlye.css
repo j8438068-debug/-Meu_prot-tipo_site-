@@ -52,8 +52,8 @@ flex-wrap: wrap;
     gap: 20px;
 }
 
-.card{ background-color: aquamarine;
-border: 2px solid  aqua;
+.card{ background-color:white;
+border: 2px solid greenyellow;
 border-radius: 30px;
 padding: 15px 35px ;
 margin: 20px ;
@@ -70,4 +70,12 @@ text-align: center;
 text-align: center;
 
 }
+#Curiosidade{text-align: center;
+    color:black;
 
+
+}
+#Iniciar{justify-content: center;
+    text-align: center;
+}
+.card{justify-content: center;}
