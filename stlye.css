@@ -60,7 +60,7 @@ margin: 20px ;
 max-width: 400px;
 flex: 1 1 240px;
 line-height: 1.5;
-box-shadow: 0 4px 10px rgba(0,0, 0,08);
+box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.507);
 text-align: center;
 
 
@@ -78,4 +78,7 @@ text-align: center;
 #Iniciar{justify-content: center;
     text-align: center;
 }
-.card{justify-content: center;}
+.container-cards{display: flex;
+ justify-content: center;
+
+}
