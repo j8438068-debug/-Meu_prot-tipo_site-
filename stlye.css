@@ -23,14 +23,14 @@ header h1{
     align-items: center;
 }
 
-img { 
+img {
     width: 150px;
     border: 3px solid green
 }
 
 th {
     background-color: green;
-    color:white 
+    color:white
 }
 
 td{
@@ -38,39 +38,39 @@ td{
 }
 
 #Animais{display: flex;
-justify-content: center;
-gap: 20px;
-flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 #Animais div {text-align: center;}
 
-.card-areas{                                        
-    display: flex; 
+.card-areas{
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
 }
 
 .card{ background-color:white;
-border: 2px solid greenyellow;
-border-radius: 30px;
-padding: 15px 35px ;
-margin: 20px ;
-max-width: 400px;
-flex: 1 1 240px;
-line-height: 1.5;
-box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.507);
-text-align: center;
+    border: 2px solid greenyellow;
+    border-radius: 30px;
+    padding: 15px 35px ;
+    margin: 20px ;
+    max-width: 400px;
+    flex: 1 1 240px;
+    line-height: 1.5;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.507);
+    text-align: center;
 
 
 
 }
 .aba{background-color: greenyellow;
-text-align: center;
+    text-align: center;
 
 }
-#Curiosidade{text-align: center;
+#Cuidados{text-align: center;
     color:black;
 
 
@@ -79,6 +79,22 @@ text-align: center;
     text-align: center;
 }
 .container-cards{display: flex;
- justify-content: center;
+    justify-content: center;
 
+}
+
+.table{ margin: 30px;
+    border-collapse: collapse;
+    justify-content: center;
+
+
+}
+th, td{
+    border: 1px solid darkgreen;
+    padding: 8px;
+    text-align: center;
+
+}
+.container-table{display: flex;
+    justify-content:center;
 }
