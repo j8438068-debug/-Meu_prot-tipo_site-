@@ -8,13 +8,16 @@ body{
     background-color: lightyellow;
 
 }
-header h1{
+
+.banner{
+    display: flex;
+    justify-content: center;
+
     color:green;
     font-size:35px;
     text-align:center;
-}
+    justify-content: center ;
 
-.banner{
     background-image: url(imagem/Gemini_Generated_Image_ktb3cdktb3cdktb3.jpeg);
     min-height: 300px;
 
@@ -97,4 +100,39 @@ th, td{
 }
 .container-table{display: flex;
     justify-content:center;
+}
+footer{background-color: darkgreen;
+ color: white;
+ text-align: center;
+ padding: 15px;
+
+
+}
+nav{font-size: 22px;
+gap: 40px;
+display: flex;
+justify-content: center;
+}
+nav a{text-decoration: none;}
+
+.parte-toda {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+}
+
+.parte-central {
+    flex: 3;
+    min-width: 0;
+}
+
+.link {
+    flex: 1;
+    max-width: 280px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 20px;
 }
