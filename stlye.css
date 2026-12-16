@@ -26,7 +26,7 @@ body{
     align-items: center;
 }
 
-img {
+.Imagem-do-Animais img {
     width: 150px;
     border: 3px solid green
 }
@@ -129,10 +129,9 @@ nav a{text-decoration: none;}
     min-width: 0;
 }
 
-.link {
+.link {background-color: white;
     flex: 1;
     max-width: 280px;
-    background-color: white;
     padding: 15px;
     border-radius: 20px;
 }
@@ -147,4 +146,32 @@ section{background-color:rgba(10, 211, 94, 0.966);
 
 }
 h2{color:white
+}
+
+.botao{display: inline-block;
+ background-color:greenyellow;
+ color: darkblue;
+ padding: 12px;
+ border-radius: 10px;
+
+
+}
+#Curiosidade{background-color: yellow;
+border: 1px solid #e6dfa3;
+
+}
+.imagem-dos-videos{
+    
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border: none;
+
+}
+.imagem-dos-videos img{max-width: 120px;
+margin: auto;
+border-radius: 12px;
+
 }
